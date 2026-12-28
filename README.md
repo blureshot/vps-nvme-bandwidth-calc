@@ -89,6 +89,16 @@ V.size({ peakRps: 20, dbGB: 5, stack: ['nginx', 'django', 'postgres'] });
 V.latency('madrid', 'newyork').rttMs;
 ```
 
+## Docker
+
+Imagen pública / public image (`node:20-alpine`, non-root):
+
+```
+docker run --rm ghcr.io/blureshot/vps-nvme-bandwidth-calc transfer --mbps 100 --util 30
+docker run --rm ghcr.io/blureshot/vps-nvme-bandwidth-calc size --rps 50 --db 20 --stack nginx,django,postgres,docker --lang en
+docker run --rm ghcr.io/blureshot/vps-nvme-bandwidth-calc latency --from madrid --to bogota
+```
+
 ## Tests
 
 ```
