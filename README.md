@@ -1,5 +1,9 @@
 # Calculadora de VPS: tráfico, tamaño y latencia / VPS sizing and bandwidth calculator
 
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/blureshot/vps-nvme-bandwidth-calc)
+
+Homebrew (macOS, Linux): `brew install blureshot/tap/vps-nvme-bandwidth-calc`
+
 **Abrir / Open:** https://blureshot.github.io/vps-nvme-bandwidth-calc/ ([English](https://blureshot.github.io/vps-nvme-bandwidth-calc/#en))
 
 [Español](#español) | [English](#english)
