@@ -1,0 +1,11 @@
+{
+  "name": "vps-nvme-bandwidth-calc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual (Spanish / English) VPS calculator: Mbps, requests per second or page views to TB per month, vCPU / RAM / NVMe disk sizing for Nginx, Django, PostgreSQL, Redis and Docker, and latency estimates between Europe, the US and Latin America. Browser page and Node CLI, no dependencies.",
+  "license": "MIT",
+  "bin": { "vps-calc": "bin/vps-calc.js" },
+  "main": "src/vps.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
